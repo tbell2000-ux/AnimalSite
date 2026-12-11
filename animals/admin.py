@@ -1,0 +1,11 @@
+from django.contrib import admin
+from .models import Animal
+
+
+@admin.register(Animal)
+class AnimalAdmin(admin.ModelAdmin):
+    list_display = ("name", "continent", "conservation_status", "featured")
+    list_filter = ("continent", "conservation_status", "featured")
+    search_fields = ("name", "scientific_name", "habitat", "diet")
+    prepopulated_fields = {"slug": ("name",)}
+    ordering = ("name",)

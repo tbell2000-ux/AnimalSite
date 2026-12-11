@@ -1,0 +1,22 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meet wildlife from every corner of the world.">
+  <title>{% block title %}Wild Atlas — Discover the animal kingdom{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/site.css' %}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{% url 'animals:home' %}"><span class="brand-mark">W</span><span>WILD <b>ATLAS</b></span></a>
+    <nav aria-label="Main navigation"><a href="{% url 'animals:list' %}">Explore animals</a><a class="nav-cta" href="{% url 'animals:list' %}">Start exploring <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer class="site-footer"><a class="brand" href="{% url 'animals:home' %}"><span class="brand-mark">W</span><span>WILD <b>ATLAS</b></span></a><p>A little closer to the wild.</p><span>Made for curious minds · © {% now "Y" %}</span></footer>
+</body>
+</html>

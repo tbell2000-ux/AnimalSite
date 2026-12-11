@@ -1,0 +1,56 @@
+[
+  {
+    "model": "animals.animal",
+    "pk": 1,
+    "fields": {
+      "name": "African elephant",
+      "scientific_name": "Loxodonta africana",
+      "slug": "african-elephant",
+      "summary": "The world’s largest land animal is also a remarkable problem solver.",
+      "description": "African elephants live in close family groups led by an older female. They communicate with calls, touch, and low rumbles that can travel long distances.\n\nAs they feed, elephants spread seeds and open paths through the landscape, helping shape the ecosystems around them.",
+      "continent": "Africa",
+      "habitat": "Savannas and forests",
+      "diet": "Herbivore",
+      "conservation_status": "EN",
+      "image_url": "",
+      "featured": true,
+      "created_at": "2026-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "animals.animal",
+    "pk": 2,
+    "fields": {
+      "name": "Red panda",
+      "scientific_name": "Ailurus fulgens",
+      "slug": "red-panda",
+      "summary": "A tree-dwelling mountain mammal with a rust-colored coat and a ringed tail.",
+      "description": "Red pandas spend much of their time in trees in the cool forests of the eastern Himalayas. Their long, bushy tails help them balance on branches and wrap around themselves for warmth.\n\nAlthough bamboo makes up most of their diet, red pandas are not closely related to giant pandas.",
+      "continent": "Asia",
+      "habitat": "Temperate mountain forests",
+      "diet": "Mostly bamboo",
+      "conservation_status": "EN",
+      "image_url": "",
+      "featured": true,
+      "created_at": "2026-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "animals.animal",
+    "pk": 3,
+    "fields": {
+      "name": "Green sea turtle",
+      "scientific_name": "Chelonia mydas",
+      "slug": "green-sea-turtle",
+      "summary": "A long-distance ocean traveler that returns to sandy beaches to nest.",
+      "description": "Green sea turtles roam tropical and subtropical oceans, often traveling hundreds or thousands of miles between feeding and nesting grounds. Adults mainly graze on seagrass and algae.\n\nFemales return to beaches to lay eggs, often near the place where they hatched. Coastal light and plastic pollution can make these journeys harder.",
+      "continent": "Oceania",
+      "habitat": "Tropical and subtropical oceans",
+      "diet": "Seagrass and algae",
+      "conservation_status": "EN",
+      "image_url": "",
+      "featured": true,
+      "created_at": "2026-01-01T12:00:00Z"
+    }
+  }
+]
