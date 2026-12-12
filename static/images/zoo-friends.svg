@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-labelledby="title desc">
+  <title id="title">Friends at the zoo</title>
+  <desc id="desc">A smiling lion, a playful tiger, and a friendly alligator, shown head to tail.</desc>
+  <defs>
+    <linearGradient id="mane" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a95625"/><stop offset="1" stop-color="#71391f"/></linearGradient>
+    <linearGradient id="lioncoat" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffc34f"/><stop offset="1" stop-color="#e98b2e"/></linearGradient>
+    <linearGradient id="tigercoat" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffae45"/><stop offset="1" stop-color="#ed7131"/></linearGradient>
+    <linearGradient id="gatorcoat" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#69c88b"/><stop offset="1" stop-color="#258a61"/></linearGradient>
+  </defs>
+  <ellipse cx="190" cy="431" rx="133" ry="18" fill="#286f45" opacity=".2"/>
+  <ellipse cx="425" cy="431" rx="112" ry="17" fill="#286f45" opacity=".2"/>
+  <ellipse cx="630" cy="431" rx="117" ry="17" fill="#286f45" opacity=".2"/>
+
+  <!-- Lion tail and full body -->
+  <path d="M238 311c42-8 71-30 67-63-2-16-14-24-27-19-15 6-13 23 0 28" fill="none" stroke="#d97c2b" stroke-width="13" stroke-linecap="round"/>
+  <path d="M267 238c5-18 28-22 39-7-7 2-11 8-12 15-9-4-18-6-27-8z" fill="#783d24"/>
+  <path d="M126 345c-7 27-10 55-8 82 1 14 11 20 23 17 9-2 12-9 12-19l4-70m31-3c0 28 1 53 4 77 1 12 9 18 20 16 10-2 13-9 11-20l-5-86m-105-2c-15 23-25 47-31 72-3 13 4 21 15 22 9 0 14-5 18-15l29-63" fill="url(#lioncoat)" stroke="#874b27" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M146 292c36-43 111-48 150-12 30 28 36 80 3 107-30 25-99 28-143 4-47-26-47-68-10-99z" fill="url(#lioncoat)" stroke="#874b27" stroke-width="5"/>
+  <path d="M179 339c14 6 28 6 41 0m35-7c12 5 24 4 34-2" fill="none" stroke="#d77a2c" stroke-width="6" stroke-linecap="round"/>
+  <path d="M81 281c-28-23-35-48-19-62 11-10 27-4 28 9 1 8-5 13-12 12" fill="none" stroke="#874b27" stroke-width="12" stroke-linecap="round"/>
+  <path d="M108 233c3-54 47-89 92-79 47 11 70 62 49 111-13 31-45 58-79 61-42 4-72-36-62-93z" fill="url(#mane)" stroke="#63351f" stroke-width="6"/>
+  <path d="M128 224c4-17 22-23 35-14m47 2c14-9 31-2 34 14" fill="#eaa33e" stroke="#63351f" stroke-width="5"/>
+  <ellipse cx="150" cy="241" rx="7" ry="10" fill="#193e37"/><ellipse cx="216" cy="241" rx="7" ry="10" fill="#193e37"/>
+  <circle cx="152" cy="238" r="2.5" fill="white"/><circle cx="218" cy="238" r="2.5" fill="white"/>
+  <ellipse cx="183" cy="266" rx="44" ry="38" fill="#f6c77a" stroke="#874b27" stroke-width="4"/>
+  <ellipse cx="183" cy="254" rx="9" ry="7" fill="#533323"/>
+  <path d="M183 261v10m0 0c-7 10-18 10-25 3m25-3c7 10 18 10 25 3" fill="none" stroke="#70412b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M165 267l-17-4m18 11-17 2m52-9 17-4m-17 11 17 2" fill="none" stroke="#9d714b" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Tiger, standing with all four legs and curved tail -->
+  <path d="M359 312c-42 5-62-18-59-44 2-17 18-25 30-13 7 7 4 17-4 21" fill="none" stroke="#ed8532" stroke-width="12" stroke-linecap="round"/>
+  <path d="M300 269l10 3-4 12-11-3z" fill="#302b29"/>
+  <path d="M367 345c-5 26-5 50-2 76 1 11 10 16 20 13 8-2 11-8 10-17l4-71m37-1c-1 28 1 52 5 75 2 11 10 16 20 12 8-3 10-9 7-19l-10-75m-91-1c-15 24-23 48-27 72-2 11 5 18 15 18 8 0 12-5 15-14l24-62" fill="url(#tigercoat)" stroke="#813e27" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M350 303c35-29 112-27 143-2 25 20 29 55 5 76-25 22-97 25-139 8-40-16-43-56-9-82z" fill="url(#tigercoat)" stroke="#813e27" stroke-width="5"/>
+  <path d="M379 301c-3 18-1 34 7 47m17-55c-4 17-3 34 5 50m19-52c-4 19-2 36 6 51m19-47c-5 16-3 31 4 43m-91 13c13 4 24 3 34-2m36 14c14 1 27-2 39-8" fill="none" stroke="#292c2b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M455 256c1-35 25-60 54-53 28 7 40 39 27 67-10 22-31 34-54 29-19-4-29-21-27-43z" fill="url(#tigercoat)" stroke="#813e27" stroke-width="5"/>
+  <path d="M464 222c-3-20 12-31 26-24 9 5 10 15 6 23m23-7c5-18 22-22 31-10 6 8 3 18-4 24" fill="#ed8532" stroke="#813e27" stroke-width="5"/>
+  <path d="M471 251l12-7m-13 20 14-4m40-14 12 7m-11 10 13 4" stroke="#292c2b" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="479" cy="253" rx="5.5" ry="8" fill="#183d36"/><ellipse cx="517" cy="253" rx="5.5" ry="8" fill="#183d36"/>
+  <circle cx="480" cy="250" r="2" fill="white"/><circle cx="518" cy="250" r="2" fill="white"/>
+  <ellipse cx="498" cy="273" rx="25" ry="20" fill="#fff0cb" stroke="#813e27" stroke-width="3"/>
+  <path d="M493 268l6-4 6 4-6 5z" fill="#4a3028"/><path d="M499 273v7m0 0c-5 6-11 6-15 1m15-1c5 6 11 6 15 1" fill="none" stroke="#70412b" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Friendly alligator, with tail, four legs, long snout, and little back scales -->
+  <path d="M546 356c-42-11-70-37-67-59 1-13 13-18 22-10 5 5 3 12-3 15 20 13 38 17 60 17" fill="url(#gatorcoat)" stroke="#205c4c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M568 374c-9 19-12 35-11 50 1 10 9 14 19 10l20-25m26-29c-2 19 1 34 8 47 4 8 12 9 19 3l12-19" fill="url(#gatorcoat)" stroke="#205c4c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M537 337c27-30 88-37 129-23 22 7 38 21 39 39 0 18-18 32-45 38-42 9-98 0-126-20-14-10-13-23 3-34z" fill="url(#gatorcoat)" stroke="#205c4c" stroke-width="5"/>
+  <path d="M610 326c27-15 64-21 103-13 18 4 30 13 29 24-1 12-16 19-37 20l-69 2z" fill="#72cc88" stroke="#205c4c" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M642 355c29 6 64 5 96-4" fill="none" stroke="#205c4c" stroke-width="4" stroke-linecap="round"/>
+  <path d="M655 357l7 10m13-11 7 10m12-12 7 9m-48-37-2 8m17-12-2 8m18-9-2 7" fill="none" stroke="#fff2c2" stroke-width="3" stroke-linecap="round"/>
+  <path d="M611 320c-4-18 7-29 20-26 9 2 12 11 8 20m20-16c-2-17 10-26 22-21 8 4 9 13 4 21" fill="#48ac72" stroke="#205c4c" stroke-width="4"/>
+  <ellipse cx="625" cy="310" rx="5" ry="7" fill="#193e37"/><ellipse cx="650" cy="304" rx="5" ry="7" fill="#193e37"/>
+  <circle cx="626" cy="308" r="2" fill="white"/><circle cx="651" cy="302" r="2" fill="white"/>
+  <path d="M688 342l7 1m11 0 6-1" stroke="#205c4c" stroke-width="3" stroke-linecap="round"/>
+</svg>

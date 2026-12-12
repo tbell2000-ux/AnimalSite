@@ -1,0 +1,18 @@
+:root{--paper:#d5efc8;--ink:#153f30;--muted:#456c53;--line:#a6d29a;--green:#126b43;--forest:#0b5136}
+.site-header{background:#16834e;color:#fff;border-bottom-color:#75c879}
+.site-header .brand{color:#fff}
+.site-header .brand b{color:#ffbd83}
+.header-search{background:#e5f5d9;border-color:#124d35;box-shadow:0 3px 0 #124d35}
+.header-search input{color:#153f30}
+.header-search input::placeholder{color:#587a5e}
+.animal-card{background:#e4f4d8}
+.animal-search{background:#e5f5d9}
+.animal-search input,.animal-controls select{background-color:#e5f5d9}
+.animal-controls select{border-color:#143d35}
+.fact-grid div{background:#e4f4d8;border-color:#a6d29a;box-shadow:0 3px 0 #a6d29a}
+.continent-back{background:#d4edbd}
+.intro-strip{background:#0b5136;color:#fff;border-top:0;border-bottom-color:#0b5136}
+.intro-strip .intro-index{color:#c4e9a8}
+.intro-strip p strong{color:#ffda69}
+.intro-strip>a{background:#d8f0c7;border-color:#a6d29a;color:#153f30}
+.site-footer{background:#0b5136}

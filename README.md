@@ -1,6 +1,6 @@
-# Wild Atlas
+# Liberty Bell Zoo
 
-A Django starter site for exploring animals around the world. It includes an animal field guide, region filter, individual animal pages, and an admin editor.
+A colorful Django zoo site for introducing visitors to Liberty Bell Zoo's animal residents. It includes a welcome page, animal collection with a native region filter, individual resident pages, and a zoo keeper admin editor.
 
 ## Run locally
 
@@ -16,7 +16,7 @@ python manage.py createsuperuser
 python manage.py runserver
 ```
 
-Open `http://127.0.0.1:8000/` for the site and `http://127.0.0.1:8000/admin/` to manage entries. The three starter animals are optional; omit the `loaddata` command if you want to begin with a blank collection. Add each animal's facts and an optional photo URL in the admin.
+Open `http://127.0.0.1:8000/` for Liberty Bell Zoo and `http://127.0.0.1:8000/admin/` to manage animal residents. The three starter animals are optional; omit the `loaddata` command if you want to begin with a blank collection. Add each resident's facts and an optional photo URL in the admin.
 
 ## Project map
 

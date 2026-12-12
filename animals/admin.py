@@ -1,6 +1,10 @@
 from django.contrib import admin
 from .models import Animal
 
+admin.site.site_header = "Liberty Bell Zoo · Zoo Keeper Admin"
+admin.site.site_title = "Liberty Bell Zoo Admin"
+admin.site.index_title = "Manage your animal residents"
+
 
 @admin.register(Animal)
 class AnimalAdmin(admin.ModelAdmin):

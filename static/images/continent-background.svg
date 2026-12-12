@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#78c9eb"/><stop offset=".64" stop-color="#d9f2eb"/><stop offset="1" stop-color="#f4edbd"/></linearGradient>
+    <linearGradient id="meadow" x2="0" y2="1"><stop stop-color="#a5d56b"/><stop offset="1" stop-color="#55994a"/></linearGradient>
+    <linearGradient id="distant" x2="0" y2="1"><stop stop-color="#a7d88d"/><stop offset="1" stop-color="#75b969"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1290" cy="165" r="76" fill="#ffe998" opacity=".85"/>
+  <g fill="#fff" opacity=".72">
+    <ellipse cx="400" cy="175" rx="105" ry="35"/><ellipse cx="355" cy="166" rx="42" ry="40"/><ellipse cx="425" cy="150" rx="55" ry="54"/><ellipse cx="475" cy="170" rx="48" ry="35"/>
+    <ellipse cx="1050" cy="240" rx="95" ry="30"/><ellipse cx="1010" cy="230" rx="38" ry="37"/><ellipse cx="1070" cy="218" rx="49" ry="47"/>
+  </g>
+  <path d="M0 490c190-100 332-47 500 4s300 25 440-42 400-45 660 26v422H0z" fill="url(#distant)"/>
+  <path d="M0 585c212-95 372-22 590 17 204 37 352-60 540-46 183 14 306 79 470 22v322H0z" fill="#81bd57"/>
+  <path d="M0 670c236-55 409 38 622 8 216-31 369-75 535-21 150 48 279 63 443 5v238H0z" fill="url(#meadow)"/>
+  <path d="M0 778c230-50 438 22 650 2 236-22 440-29 950 15v105H0z" fill="#70ae4d"/>
+  <!-- Simple friendly trees and flowers frame the world picker -->
+  <g opacity=".78" stroke="#6f8a4b" stroke-width="12" stroke-linecap="round">
+    <path d="M113 622v-88m56 96v-70m1253 68v-92m61 105v-76" fill="none"/>
+  </g>
+  <g fill="#568e50" opacity=".86">
+    <circle cx="112" cy="519" r="46"/><circle cx="151" cy="500" r="54"/><circle cx="190" cy="530" r="42"/>
+    <circle cx="169" cy="551" r="44"/><circle cx="279" cy="552" r="37"/><circle cx="1425" cy="510" r="50"/>
+    <circle cx="1470" cy="491" r="58"/><circle cx="1517" cy="526" r="45"/><circle cx="1458" cy="552" r="44"/>
+    <circle cx="1368" cy="557" r="35"/>
+  </g>
+  <g fill="#ffd875" opacity=".9"><circle cx="290" cy="705" r="8"/><circle cx="325" cy="737" r="6"/><circle cx="1265" cy="710" r="8"/><circle cx="1300" cy="744" r="6"/><circle cx="560" cy="752" r="7"/><circle cx="1080" cy="770" r="7"/></g>
+  <!-- Soft trees framing the landscape -->
+  <g fill="#39784d" opacity=".82">
+    <path d="M0 570q25-135 55 0 30-174 62 0 34-134 64 0v160H0z"/><path d="M1460 560q24-145 55 0 28-180 63 0 31-132 65 0v180h-183z"/>
+  </g>
+  <g fill="#2f7146" opacity=".9"><path d="M0 720q22-110 44 0 24-137 48 0 25-102 49 0v180H0z"/><path d="M1450 730q22-130 44 0 24-116 48 0 24-140 50 0v170h-142z"/></g>
+  <g fill="#fff" opacity=".75"><path d="M700 229q18-18 36 0 15-22 31 0" fill="none" stroke="#fff" stroke-width="5"/><path d="M1235 320q14-12 28 0 13-16 26 0" fill="none" stroke="#fff" stroke-width="4"/></g>
+  <g fill="#526a57" opacity=".5"><path d="M1140 398q20-22 39 0-19-7-39 0zm70 18q17-20 35 0-18-7-35 0zm-894-52q14-17 29 0-15-6-29 0z"/></g>
+  <path d="M0 0h1600v900H0z" fill="#fff" opacity=".06"/>
+</svg>
