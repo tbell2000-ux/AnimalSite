@@ -1,0 +1,157 @@
+/* Homepage-only visual refresh for Liberty Bell Zoo. */
+.hero {
+  min-height: 555px;
+  padding-left: max(7%, calc((100% - 1180px) / 2));
+  padding-right: max(6%, calc((100% - 1180px) / 2));
+  background-color: #78d8d1;
+  background-image:
+    linear-gradient(90deg, rgba(120, 216, 209, .94) 0%, rgba(120, 216, 209, .82) 39%, rgba(120, 216, 209, .28) 72%, rgba(120, 216, 209, .08) 100%),
+    url('../images/zoo-hero-background.png');
+  background-position: center, center 57%;
+  background-size: cover;
+}
+
+.hero:before {
+  content: '✦';
+  left: 4%;
+  top: 42px;
+  color: #fff;
+  font-size: 42px;
+  text-shadow: 0 2px 0 rgba(20, 61, 53, .08);
+}
+
+.hero:after {
+  content: '✳';
+  right: 48%;
+  top: 54px;
+  color: #ffda69;
+  font-size: 37px;
+}
+
+.hero-copy {
+  align-self: center;
+  padding-top: 55px;
+  padding-bottom: 48px;
+  max-width: 570px;
+}
+
+.hero h1 {
+  max-width: 620px;
+  font-size: clamp(48px, 5.3vw, 70px);
+}
+
+.hero-intro {
+  max-width: 460px;
+  color: #1d574d;
+}
+
+.hero-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  min-height: 555px;
+  margin-right: -2vw;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.hero-art.earth-button {
+  background: transparent;
+}
+
+.hero-art:before,
+.hero-art:after {
+  content: none;
+  display: none;
+}
+
+.hero-art > img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: min(84%, 400px);
+  max-height: 430px;
+  object-fit: contain;
+  filter: drop-shadow(0 14px 9px rgba(16, 75, 63, .24));
+  transition: transform .25s ease, filter .25s ease;
+}
+
+.hero-art:hover > img {
+  transform: translateY(-6px) rotate(2deg);
+  filter: drop-shadow(0 19px 12px rgba(16, 75, 63, .28));
+}
+
+.earth-hint {
+  position: absolute;
+  z-index: 2;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 9px 17px;
+  border: 2px solid #143d35;
+  border-radius: 999px;
+  background: #fffdf0;
+  color: #143d35;
+  font: 700 12px 'Fredoka', 'Trebuchet MS', sans-serif;
+  box-shadow: 0 4px 0 #143d35;
+}
+
+.earth-hint b {
+  margin-left: 7px;
+  color: #ed6255;
+}
+
+.intro-strip {
+  position: relative;
+  z-index: 1;
+}
+
+.featured {
+  padding-top: 62px;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    padding-left: 6%;
+    padding-right: 6%;
+    background-position: center, 54% center;
+  }
+  .hero-art {
+    margin-right: -4vw;
+  }
+  .hero-art > img {
+    width: min(90%, 350px);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    background-image:
+      linear-gradient(180deg, rgba(120, 216, 209, .91) 0%, rgba(120, 216, 209, .72) 53%, rgba(120, 216, 209, .12) 100%),
+      url('../images/zoo-hero-background.png');
+    background-position: center, 50% center;
+    background-size: cover;
+  }
+  .hero-art {
+    min-height: 300px;
+    margin: 0 5%;
+    border-radius: 24px 24px 0 0;
+    background: transparent;
+  }
+  .hero-art > img {
+    width: min(78%, 285px);
+    max-height: 270px;
+  }
+  .earth-hint {
+    bottom: 17px;
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-art > img { transition: none; }
+}
