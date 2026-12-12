@@ -13,3 +13,7 @@ class AnimalAdmin(admin.ModelAdmin):
     search_fields = ("name", "scientific_name", "habitat", "diet")
     prepopulated_fields = {"slug": ("name",)}
     ordering = ("name",)
+    fields = (
+        "name", "scientific_name", "slug", "summary", "description", "continent",
+        "habitat", "diet", "conservation_status", "image_url", "video_url", "featured",
+    )
