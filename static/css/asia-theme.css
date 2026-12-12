@@ -1,0 +1,71 @@
+/* Warm lantern inspired colors for the Asia animal collection. */
+.page-hero.asia-intro {
+  overflow: hidden;
+  color: #fff8e5;
+  background:
+    radial-gradient(circle at 50% 15%, rgba(255, 211, 104, .18) 0 3px, transparent 4px) 0 0 / 44px 44px,
+    linear-gradient(135deg, #a91425, #d6282f 55%, #8f101f);
+  border-bottom: 7px solid #e8b84d;
+}
+
+.page-hero.asia-intro .eyebrow { color: #ffdf83; }
+.page-hero.asia-intro h1 { color: #fff5d9; }
+.page-hero.asia-intro h1 em { color: #ffd45d; }
+.page-hero.asia-intro > p:last-child { color: #ffe9bd; }
+.page-hero.asia-intro .continent-back {
+  color: #fff5d9;
+  background: rgba(89, 8, 22, .35);
+  border-color: #f5d273;
+}
+
+.page-hero.asia-intro:before,
+.page-hero.asia-intro:after {
+  content: "";
+  top: 19px;
+  width: 76px;
+  height: 122px;
+  opacity: .9;
+  border: 0;
+  border-top: 2px solid #f5d273;
+  border-radius: 0;
+  background:
+    repeating-linear-gradient(90deg, #f0c95d 0 2px, transparent 2px 6px) 50% 100% / 34% 19% no-repeat,
+    linear-gradient(#f0c95d 0 5px, transparent 5px 79%, #f0c95d 79% 84%, transparent 84%) center / 100% 100% no-repeat,
+    repeating-linear-gradient(90deg, transparent 0 10px, rgba(255, 218, 112, .35) 10px 12px, transparent 12px 20px) center / 100% 78% no-repeat,
+    radial-gradient(ellipse at center, #f3483f 0 53%, #d5212c 62% 72%, #a91220 76% 81%, transparent 83%) center top / 100% 83% no-repeat;
+  filter: drop-shadow(0 7px 5px rgba(68, 5, 15, .24));
+}
+
+.page-hero.asia-intro:before { left: 7%; transform: rotate(-5deg); }
+.page-hero.asia-intro:after { right: 7%; transform: rotate(5deg) scale(.84); }
+
+.collection.asia-animals {
+  background:
+    radial-gradient(circle at 22px 22px, rgba(255, 217, 117, .14) 0 3px, transparent 4px) 0 0 / 54px 54px,
+    linear-gradient(145deg, #8f1725, #b41f2b 58%, #761522);
+}
+
+.collection.asia-animals:before,
+.collection.asia-animals:after {
+  content: "🏮";
+  top: 92px;
+  color: #ffd267;
+  opacity: .18;
+  font: 160px/1 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif;
+}
+
+.collection.asia-animals .animal-controls { color: #fff4dc; }
+.collection.asia-animals .animal-search { border-color: #5c101a; box-shadow: 0 4px 0 #5c101a; }
+.collection.asia-animals .animal-search button { border-left-color: #5c101a; }
+.collection.asia-animals .clear-search { color: #5c101a; background: #ffe5a6; }
+.collection.asia-animals .animal-card { border-color: #5c101a; box-shadow: 0 6px 0 #5c101a; }
+.collection.asia-animals .animal-card:hover { box-shadow: 0 11px 0 #5c101a; }
+.collection.asia-animals .card-region { color: #8e1e2b; background: #fff0c9; }
+.collection.asia-animals .card-arrow { border-color: #5c101a; }
+
+@media (max-width: 600px) {
+  .page-hero.asia-intro:before { left: -18px; }
+  .page-hero.asia-intro:after { right: -20px; }
+  .collection.asia-animals:before,
+  .collection.asia-animals:after { font-size: 100px; }
+}

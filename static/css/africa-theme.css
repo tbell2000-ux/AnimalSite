@@ -1,0 +1,78 @@
+/* Bold geometric colors inspired by the Africa page reference artwork. */
+.page-hero.africa-intro {
+  overflow: hidden;
+  color: #fff8dc;
+  background-color: #111315;
+  background-image: url('../images/africa-mask-pattern.svg');
+  background-size: 440px 390px;
+  background-position: center;
+  border-bottom: 7px solid #ffb51b;
+}
+
+.page-hero.africa-intro .eyebrow { color: #ffd65a; }
+.page-hero.africa-intro h1 { color: #fff4d1; }
+.page-hero.africa-intro h1 em {
+  color: #fff8e5;
+  -webkit-text-stroke: 1.5px #8e1420;
+  paint-order: stroke fill;
+  text-shadow: 2px 3px 0 #8e1420;
+}
+.page-hero.africa-intro > p:last-child { color: #d8f0db; }
+.page-hero.africa-intro .continent-back {
+  color: #fff5d8;
+  background: rgba(1, 38, 40, .48);
+  border-color: #ffbd27;
+}
+
+.page-hero.africa-intro:before,
+.page-hero.africa-intro:after {
+  content: "";
+  top: 18px;
+  width: 112px;
+  height: 142px;
+  opacity: .86;
+  font-size: 0;
+  border: 3px solid #ffbf24;
+  clip-path: polygon(50% 0, 88% 13%, 96% 34%, 81% 56%, 70% 88%, 50% 100%, 30% 88%, 19% 56%, 4% 34%, 12% 13%);
+  background:
+    radial-gradient(ellipse at 33% 38%, #102d2f 0 11%, transparent 12%),
+    radial-gradient(ellipse at 67% 38%, #102d2f 0 11%, transparent 12%),
+    linear-gradient(180deg, transparent 0 56%, #ed392a 57% 68%, transparent 69%),
+    repeating-linear-gradient(0deg, transparent 0 19px, rgba(255, 196, 42, .72) 20px 23px, transparent 24px 36px),
+    linear-gradient(90deg, #f68a16, #ffbe24 50%, #e94128);
+  filter: drop-shadow(0 7px 5px rgba(0, 25, 25, .35));
+}
+
+.page-hero.africa-intro:before { left: 7%; transform: rotate(-7deg); }
+.page-hero.africa-intro:after { right: 7%; transform: rotate(7deg) scale(.88); }
+
+.collection.africa-animals {
+  background-color: #111315;
+  background-image: url('../images/africa-mask-pattern.svg');
+  background-size: 520px 460px;
+  background-position: center top;
+}
+
+.collection.africa-animals:before,
+.collection.africa-animals:after {
+  content: "◆";
+  color: #ffb51b;
+  opacity: .32;
+  text-shadow: 0 0 0 #f34a2f, 12px 12px 0 #f34a2f, -12px 12px 0 #ffb51b;
+}
+
+.collection.africa-animals .animal-controls { color: #fff4dc; }
+.collection.africa-animals .animal-search { border-color: #042f32; box-shadow: 0 4px 0 #042f32; }
+.collection.africa-animals .animal-search button { border-left-color: #042f32; }
+.collection.africa-animals .clear-search { color: #073e40; background: #ffdc75; }
+.collection.africa-animals .animal-card { border-color: #042f32; box-shadow: 0 6px 0 #042f32; }
+.collection.africa-animals .animal-card:hover { box-shadow: 0 11px 0 #042f32; }
+.collection.africa-animals .card-region { color: #074e51; background: #ffedb7; }
+.collection.africa-animals .card-arrow { border-color: #042f32; }
+
+@media (max-width: 600px) {
+  .page-hero.africa-intro:before { left: -24px; }
+  .page-hero.africa-intro:after { right: -24px; }
+  .collection.africa-animals:before,
+  .collection.africa-animals:after { font-size: 150px; }
+}

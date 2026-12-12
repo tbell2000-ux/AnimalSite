@@ -1,0 +1,97 @@
+/* Brazil-inspired Amazon greens with sunny yellow and river-blue accents. */
+.page-hero.south-america-intro {
+  position: relative;
+  min-height: 340px;
+  overflow: hidden;
+  color: #f5f7df;
+  background: #07512d url('../images/amazon-jungle-pattern.svg') center / 380px 335px repeat;
+  border-bottom: 8px solid #f1c928;
+}
+
+.page-hero.south-america-intro:before,
+.page-hero.south-america-intro:after {
+  content: "✦";
+  top: 25px;
+  color: #f1d64e;
+  opacity: .75;
+  font: 110px/1 Georgia, serif;
+}
+
+.page-hero.south-america-intro:before { left: 3%; transform: rotate(-10deg); }
+.page-hero.south-america-intro:after { right: 3%; transform: rotate(10deg); }
+.page-hero.south-america-intro .eyebrow { color: #f4d63e; }
+.page-hero.south-america-intro h1 { position: relative; z-index: 2; max-width: 620px; color: #fff9df; }
+.page-hero.south-america-intro h1 em { color: #ffdc36; }
+.page-hero.south-america-intro > p:last-of-type { position: relative; z-index: 2; max-width: 520px; color: #d9f2d6; }
+.page-hero.south-america-intro .continent-back { background: #f4f4cf; border-color: #f1c928; color: #124b2c; }
+
+.amazon-scene {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  right: 8%;
+  width: clamp(290px, 34vw, 430px);
+  height: 235px;
+  overflow: hidden;
+  transform: translateY(-43%);
+  border: 4px solid rgba(247,255,215,.85);
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 78% 22%, #ffd84b 0 22px, rgba(255,216,75,.2) 23px 38px, transparent 39px),
+    linear-gradient(180deg, #70d2df 0%, #bce9c8 56%, #398d45 57%);
+  box-shadow: 0 12px 25px rgba(0, 29, 18, .34);
+}
+
+.amazon-river {
+  position: absolute;
+  z-index: 1;
+  left: -10%;
+  bottom: -6%;
+  width: 120%;
+  height: 34%;
+  border-radius: 50% 48% 0 0;
+  background: linear-gradient(180deg, #55c8da, #188eb1);
+  transform: rotate(-4deg);
+}
+
+.amazon-scene .amazon-sun { top: 13%; right: 13%; width: 44px; height: 44px; border-radius: 50%; background: #ffd94a; box-shadow: 0 0 0 9px rgba(255,217,74,.25); }
+.amazon-scene:before,.amazon-scene:after { content: ""; position: absolute; z-index: 2; bottom: 24%; width: 52%; height: 39%; border-radius: 70% 70% 10% 10%; background: linear-gradient(145deg, #269348, #0b5e36); }
+.amazon-scene:before { left: -18%; transform: rotate(-15deg); }
+.amazon-scene:after { right: -18%; transform: rotate(15deg); }
+.amazon-scene span:not(.amazon-river) { position: absolute; z-index: 3; line-height: 1; filter: drop-shadow(0 3px 2px rgba(0,30,20,.3)); }
+.amazon-scene .amazon-river { z-index: 2; }
+.amazon-scene .amazon-toucan { top: 24%; left: 18%; font-size: 48px; }
+.amazon-scene .amazon-jaguar { bottom: 15%; left: 46%; font-size: 49px; }
+.amazon-scene .amazon-sloth { top: 35%; right: 13%; font-size: 43px; }
+.amazon-scene .leaf-one { top: 8%; left: 5%; font-size: 34px; }
+.amazon-scene .leaf-two { bottom: 7%; right: 5%; font-size: 34px; }
+
+.collection.south-america-animals {
+  background: #064b2b url('../images/amazon-jungle-pattern.svg') center top / 460px 406px repeat;
+}
+
+.collection.south-america-animals:before,
+.collection.south-america-animals:after { content: "❧"; top: 100px; color: #a7d64a; opacity: .26; font: 280px/1 Georgia, serif; }
+.collection.south-america-animals .animal-controls { color: #f4f5d9; }
+.collection.south-america-animals .animal-search { border-color: #083d26; box-shadow: 0 4px 0 #083d26; }
+.collection.south-america-animals .animal-search button { border-left-color: #083d26; background: #f6d33e; }
+.collection.south-america-animals .clear-search { color: #12492c; background: #e9f2bf; }
+.collection.south-america-animals .animal-card { border-color: #073d26; box-shadow: 0 6px 0 #052d20; }
+.collection.south-america-animals .animal-card:hover { box-shadow: 0 11px 0 #052d20; }
+.collection.south-america-animals .card-region { color: #145b34; background: #e8f3b9; }
+.collection.south-america-animals .card-arrow { border-color: #073d26; background: #f6d33e; }
+.collection.south-america-animals .tone-sand { background: linear-gradient(145deg, #ffeb8a, #e5a74d); }
+.collection.south-america-animals .tone-sage { background: linear-gradient(145deg, #b9eb8b, #51bb71); }
+.collection.south-america-animals .tone-rose { background: linear-gradient(145deg, #a8e5d4, #42a987); }
+
+@media (max-width: 760px) {
+  .page-hero.south-america-intro { min-height: 0; padding-bottom: 26px; }
+  .amazon-scene { position: relative; top: auto; right: auto; width: min(86vw, 430px); margin: 22px auto 0; transform: none; }
+}
+
+@media (max-width: 600px) {
+  .page-hero.south-america-intro:before { left: -42px; }
+  .page-hero.south-america-intro:after { right: -42px; }
+  .collection.south-america-animals:before,
+  .collection.south-america-animals:after { font-size: 155px; }
+}

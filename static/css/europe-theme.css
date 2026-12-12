@@ -1,0 +1,100 @@
+/* An elegant, warm postcard collection for Europe's animal residents. */
+.page-hero.europe-intro {
+  position: relative;
+  min-height: 340px;
+  overflow: hidden;
+  color: #39271c;
+  background:
+    radial-gradient(circle at 8% 22%, rgba(255,255,255,.34) 0 2px, transparent 3px) 0 0 / 42px 42px,
+    linear-gradient(112deg, #f1dfbd 0%, #ead2a8 58%, #c59a65 100%);
+  border-bottom: 8px solid #9c6135;
+}
+
+.page-hero.europe-intro:before,
+.page-hero.europe-intro:after {
+  content: "✦";
+  top: 28px;
+  color: #a46c38;
+  opacity: .26;
+  font: 120px/1 Georgia, serif;
+}
+
+.page-hero.europe-intro:before { left: 4%; transform: rotate(-14deg); }
+.page-hero.europe-intro:after { right: 4%; transform: rotate(14deg); }
+.page-hero.europe-intro .eyebrow { color: #87502e; }
+.page-hero.europe-intro h1 { position: relative; z-index: 2; max-width: 620px; color: #432d20; }
+.page-hero.europe-intro h1 em { color: #a33f2d; }
+.page-hero.europe-intro > p:last-of-type { position: relative; z-index: 2; max-width: 520px; color: #614b38; }
+.page-hero.europe-intro .continent-back { background: #fff7e8; border-color: #9c6135; color: #513a28; }
+
+.europe-postcards {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  right: 10%;
+  width: 340px;
+  height: 250px;
+  transform: translateY(-43%);
+}
+
+.postcard {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 154px;
+  height: 190px;
+  padding: 10px 10px 23px;
+  border: 7px solid #fffaf0;
+  border-radius: 5px;
+  color: #4b3323;
+  background: linear-gradient(180deg, #82c6d6 0 51%, #f0c574 52% 76%, #b75d3f 77%);
+  box-shadow: 0 9px 18px rgba(70, 43, 24, .28), 0 0 0 1px #b9905f;
+}
+
+.postcard span { font: 68px/1 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif; filter: drop-shadow(0 3px 1px rgba(38,34,29,.25)); }
+.postcard b { margin-top: 8px; font: 700 12px/1 var(--display); letter-spacing: .16em; }
+.postcard-paris { top: 16px; left: 25px; transform: rotate(-12deg); }
+.postcard-rome { top: 3px; left: 120px; z-index: 2; transform: rotate(7deg); background: linear-gradient(180deg, #9cc9d6 0 48%, #dfb777 49% 76%, #a9583d 77%); }
+.postcard-prague { top: 48px; left: 207px; transform: rotate(14deg); background: linear-gradient(180deg, #9bbdd0 0 48%, #e4c184 49% 76%, #95513a 77%); }
+
+.collection.europe-animals {
+  background:
+    radial-gradient(circle at 20px 20px, rgba(238,204,142,.13) 0 2px, transparent 3px) 0 0 / 42px 42px,
+    linear-gradient(145deg, #3c2a20, #59402d 56%, #34251d);
+}
+
+.collection.europe-animals:before,
+.collection.europe-animals:after {
+  position: absolute;
+  top: 110px;
+  color: #f2d6a7;
+  opacity: .22;
+  font: 240px/1 Georgia, serif;
+}
+
+.collection.europe-animals:before { content: "✦"; }
+.collection.europe-animals:after { content: "✦"; }
+
+.collection.europe-animals .animal-controls { color: #fff2dc; }
+.collection.europe-animals .animal-search { border-color: #4b3425; box-shadow: 0 4px 0 #4b3425; }
+.collection.europe-animals .animal-search button { border-left-color: #4b3425; background: #e8c27e; }
+.collection.europe-animals .clear-search { color: #553c28; background: #f5e5c4; }
+.collection.europe-animals .animal-card { border-color: #513925; background: #fffaf0; box-shadow: 0 6px 0 #35241a; }
+.collection.europe-animals .animal-card:hover { box-shadow: 0 11px 0 #35241a; }
+.collection.europe-animals .card-region { color: #704c2f; background: #f3e2bd; }
+.collection.europe-animals .card-arrow { border-color: #513925; background: #e8c27e; }
+
+@media (max-width: 760px) {
+  .page-hero.europe-intro { min-height: 0; padding-bottom: 26px; }
+  .europe-postcards { position: relative; top: auto; right: auto; width: 300px; height: 220px; margin: 14px auto 0; transform: scale(.88); transform-origin: top center; }
+}
+
+@media (max-width: 600px) {
+  .page-hero.europe-intro:before { left: -42px; }
+  .page-hero.europe-intro:after { right: -42px; }
+  .europe-postcards { margin-bottom: -22px; }
+  .collection.europe-animals:before,
+  .collection.europe-animals:after { font-size: 145px; }
+}

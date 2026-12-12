@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="300" viewBox="0 0 340 300">
+  <rect width="340" height="300" fill="#07512d"/>
+  <g fill="none" stroke="#18733b" stroke-width="3" opacity=".7">
+    <path d="M-20 275Q75 205 80 100T210-20M105 325Q160 220 275 205T370 95M-30 110Q70 35 180 60T355-10"/>
+  </g>
+  <g fill="#168044" stroke="#68aa43" stroke-width="2" opacity=".65">
+    <path d="M34 172Q-3 148 6 103q40 13 28 69zm2-5q8-37-18-57M104 62Q73 25 93 0q38 28 15 65zm-1-4q-2-31-18-45M224 152q16-47 62-39-2 42-58 44zm7-3q25-23 44-28M288 274q-5-44 36-59 17 42-31 65zm4-2q14-31 26-43M194 287q-38-25-24-69 42 18 27 67zm-1-4q4-37-12-54"/>
+  </g>
+  <g fill="#9dcf4b" opacity=".75">
+    <circle cx="57" cy="238" r="3"/><circle cx="257" cy="46" r="3"/><circle cx="305" cy="129" r="3"/><circle cx="132" cy="197" r="3"/>
+    <path d="m247 238 7-12 7 12zm-143-93 6-10 6 10zm130-106 6-11 6 11z"/>
+  </g>
+  <g fill="#f0c83c" opacity=".72"><circle cx="146" cy="42" r="2"/><circle cx="78" cy="80" r="2"/><circle cx="274" cy="198" r="2"/><circle cx="122" cy="272" r="2"/></g>
+</svg>

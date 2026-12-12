@@ -1,0 +1,94 @@
+/* A frosty, friendly polar world for Antarctica's animal collection. */
+.page-hero.antarctica-intro {
+  position: relative;
+  min-height: 320px;
+  overflow: hidden;
+  color: #163f55;
+  background:
+    radial-gradient(circle at 8% 18%, rgba(255,255,255,.9) 0 2px, transparent 3px) 0 0 / 58px 58px,
+    radial-gradient(circle at 72% 40%, rgba(255,255,255,.8) 0 3px, transparent 4px) 0 0 / 86px 86px,
+    linear-gradient(145deg, #e8faff, #b8e9f7 55%, #eafaff);
+  border-bottom: 7px solid #78cce4;
+}
+
+.page-hero.antarctica-intro:before,
+.page-hero.antarctica-intro:after {
+  content: "❄";
+  top: 18px;
+  color: #fff;
+  opacity: .8;
+  font: 150px/1 'Trebuchet MS', sans-serif;
+  text-shadow: 0 4px 12px rgba(70, 166, 204, .24);
+}
+
+.page-hero.antarctica-intro:before { left: 3%; transform: rotate(-12deg); }
+.page-hero.antarctica-intro:after { right: 3%; transform: rotate(12deg); }
+.page-hero.antarctica-intro .eyebrow { color: #267b9b; }
+.page-hero.antarctica-intro h1 { position: relative; z-index: 1; max-width: 600px; color: #153e59; }
+.page-hero.antarctica-intro h1 em { color: #158bb5; }
+.page-hero.antarctica-intro > p:last-of-type { position: relative; z-index: 1; max-width: 510px; color: #386c82; }
+.page-hero.antarctica-intro .continent-back { background: #f7fdff; border-color: #83cfe5; color: #1a536c; }
+
+.antarctica-scene {
+  position: absolute;
+  z-index: 0;
+  top: 50%;
+  right: 9%;
+  display: grid;
+  place-items: center;
+  width: clamp(210px, 23vw, 300px);
+  aspect-ratio: 1;
+  transform: translateY(-42%);
+  border: 3px solid rgba(255,255,255,.95);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, #248fb8 0 15%, #41b9d4 16% 25%, transparent 26% 29%, #1689b5 30% 40%, transparent 41% 44%, #50bfda 45% 55%, transparent 56% 59%, #9de5f1 60% 68%, #f4fdff 69% 74%, transparent 75%),
+    radial-gradient(circle, #e5fbff, #8bd9eb 68%, transparent 70%);
+  box-shadow: 0 0 0 9px rgba(255,255,255,.48), 0 12px 22px rgba(33,109,140,.23);
+}
+
+.antarctica-scene span { position: absolute; line-height: 1; filter: drop-shadow(0 2px 0 rgba(18,67,91,.18)); }
+.antarctica-scene .scene-penguin { top: 17%; left: 20%; font-size: 43px; }
+.antarctica-scene .scene-whale { top: 37%; right: 14%; font-size: 58px; }
+.antarctica-scene .scene-seal { bottom: 15%; left: 34%; font-size: 43px; }
+
+.collection.antarctica-animals {
+  background:
+    radial-gradient(circle at 17px 18px, rgba(255,255,255,.8) 0 2px, transparent 3px) 0 0 / 48px 48px,
+    radial-gradient(circle at 38px 40px, rgba(111,199,224,.22) 0 4px, transparent 5px) 0 0 / 76px 76px,
+    linear-gradient(180deg, #d8f3fb, #c5eaf5 55%, #eafaff);
+  border-top: 5px solid #fff;
+}
+
+.collection.antarctica-animals:before,
+.collection.antarctica-animals:after {
+  content: "❄";
+  top: 110px;
+  color: #fff;
+  opacity: .72;
+  font: 250px/1 'Trebuchet MS', sans-serif;
+}
+
+.collection.antarctica-animals .animal-controls { color: #164b64; }
+.collection.antarctica-animals .animal-search { border-color: #276b85; box-shadow: 0 4px 0 #276b85; }
+.collection.antarctica-animals .animal-search button { border-left-color: #276b85; background: #ffe5a0; }
+.collection.antarctica-animals .clear-search { color: #164b64; background: #fff; }
+.collection.antarctica-animals .animal-card { border-color: #4b9bb7; box-shadow: 0 6px 0 #4b9bb7; }
+.collection.antarctica-animals .animal-card:hover { box-shadow: 0 11px 0 #4b9bb7; }
+.collection.antarctica-animals .card-region { color: #22617a; background: #e5f8fd; }
+.collection.antarctica-animals .card-arrow { border-color: #4b9bb7; }
+.collection.antarctica-animals .tone-sand { background: linear-gradient(145deg, #edfaff, #b6e9f5); }
+.collection.antarctica-animals .tone-sage { background: linear-gradient(145deg, #e1f8ff, #9bdceb); }
+.collection.antarctica-animals .tone-rose { background: linear-gradient(145deg, #f3fcff, #c3e5f2); }
+
+@media (max-width: 760px) {
+  .page-hero.antarctica-intro { min-height: 0; }
+  .antarctica-scene { position: relative; top: auto; right: auto; width: min(70vw, 250px); margin: 23px auto 3px; transform: none; }
+  .page-hero.antarctica-intro:before { left: -42px; }
+  .page-hero.antarctica-intro:after { right: -42px; }
+}
+
+@media (max-width: 600px) {
+  .collection.antarctica-animals:before,
+  .collection.antarctica-animals:after { font-size: 150px; }
+}

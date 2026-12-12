@@ -1,0 +1,107 @@
+/* A sunny red-earth Outback scene for Oceania's animal residents. */
+.page-hero.oceania-intro {
+  position: relative;
+  min-height: 340px;
+  overflow: hidden;
+  color: #552820;
+  background:
+    radial-gradient(circle at 10% 17%, rgba(255,255,255,.7) 0 2px, transparent 3px) 0 0 / 54px 54px,
+    linear-gradient(155deg, #f4d5d7 0%, #efb5a4 48%, #db8061 100%);
+  border-bottom: 8px solid #a53f2d;
+}
+
+.page-hero.oceania-intro:before,
+.page-hero.oceania-intro:after {
+  content: "✦";
+  top: 20px;
+  color: #fff0bd;
+  opacity: .7;
+  font: 120px/1 Georgia, serif;
+}
+
+.page-hero.oceania-intro:before { left: 3%; transform: rotate(-12deg); }
+.page-hero.oceania-intro:after { right: 3%; transform: rotate(12deg); }
+.page-hero.oceania-intro .eyebrow { color: #98412c; }
+.page-hero.oceania-intro h1 { position: relative; z-index: 2; max-width: 610px; color: #552820; }
+.page-hero.oceania-intro h1 em { color: #a33d2b; }
+.page-hero.oceania-intro > p:last-of-type { position: relative; z-index: 2; max-width: 530px; color: #704132; }
+.page-hero.oceania-intro .continent-back { background: #fff4e5; border-color: #a95136; color: #633224; }
+
+.oceania-scene {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  right: 8%;
+  width: clamp(290px, 34vw, 430px);
+  height: 240px;
+  overflow: hidden;
+  transform: translateY(-43%);
+  border: 4px solid rgba(255,255,255,.8);
+  border-radius: 26px;
+  background:
+    radial-gradient(circle at 78% 23%, #fff0a3 0 26px, rgba(255,240,163,.34) 27px 41px, transparent 42px),
+    linear-gradient(180deg, #f2c6d1 0%, #f4a982 58%, #e98d60 59%);
+  box-shadow: 0 12px 25px rgba(106, 45, 31, .22);
+}
+
+.outback-horizon {
+  position: absolute;
+  z-index: 1;
+  left: -8%;
+  right: -8%;
+  bottom: 0;
+  height: 39%;
+  background: linear-gradient(170deg, transparent 0 25%, #c96a43 26% 50%, transparent 51%), linear-gradient(190deg, transparent 0 18%, #b65339 19% 100%);
+}
+
+.uluru-rock {
+  position: absolute;
+  z-index: 2;
+  left: 18%;
+  bottom: 23%;
+  width: 65%;
+  height: 45%;
+  border: 2px solid rgba(120, 45, 29, .35);
+  border-radius: 54% 50% 11% 13% / 79% 80% 18% 17%;
+  background: repeating-linear-gradient(102deg, transparent 0 22px, rgba(106, 35, 27, .2) 23px 27px, transparent 28px 42px), linear-gradient(105deg, #c84e32, #ee7846 40%, #b74130 78%, #9f362c);
+  box-shadow: inset 0 -13px 18px rgba(87, 31, 26, .25), 0 7px 0 rgba(99, 43, 30, .2);
+}
+
+.outback-sun { position: absolute; z-index: 1; top: 13%; right: 13%; width: 48px; height: 48px; border-radius: 50%; background: #ffe890; box-shadow: 0 0 0 11px rgba(255,232,144,.25); }
+.oceania-scene .outback-kangaroo,.oceania-scene .outback-koala,.oceania-scene .outback-croc { position: absolute; z-index: 3; line-height: 1; filter: drop-shadow(0 3px 1px rgba(61,35,27,.3)); }
+.oceania-scene .outback-kangaroo { bottom: 13%; left: 8%; font-size: 49px; }
+.oceania-scene .outback-koala { bottom: 16%; right: 8%; font-size: 42px; }
+.oceania-scene .outback-croc { bottom: 8%; left: 42%; font-size: 39px; }
+.outback-sign { position: absolute; z-index: 4; top: 12px; left: 12px; padding: 5px 9px; border: 2px solid #5b2b20; border-radius: 4px; background: #f6d88c; color: #643024; font: 700 10px/1.25 var(--display); letter-spacing: .08em; box-shadow: 2px 3px 0 rgba(65,34,26,.35); transform: rotate(-4deg); }
+
+.collection.oceania-animals {
+  background:
+    radial-gradient(circle at 14px 15px, rgba(255,216,155,.2) 0 2px, transparent 3px) 0 0 / 42px 42px,
+    linear-gradient(145deg, #8c3b30, #a94c36 55%, #713027);
+}
+
+.collection.oceania-animals:before,
+.collection.oceania-animals:after { content: "☀"; top: 115px; color: #ffd892; opacity: .2; font: 250px/1 Georgia, serif; }
+.collection.oceania-animals .animal-controls { color: #fff2dd; }
+.collection.oceania-animals .animal-search { border-color: #59281f; box-shadow: 0 4px 0 #59281f; }
+.collection.oceania-animals .animal-search button { border-left-color: #59281f; background: #ffd47a; }
+.collection.oceania-animals .clear-search { color: #673226; background: #ffebbd; }
+.collection.oceania-animals .animal-card { border-color: #59281f; box-shadow: 0 6px 0 #59281f; }
+.collection.oceania-animals .animal-card:hover { box-shadow: 0 11px 0 #59281f; }
+.collection.oceania-animals .card-region { color: #783b2a; background: #ffe9b1; }
+.collection.oceania-animals .card-arrow { border-color: #59281f; background: #ffd47a; }
+.collection.oceania-animals .tone-sand { background: linear-gradient(145deg, #ffe0a0, #e99a59); }
+.collection.oceania-animals .tone-sage { background: linear-gradient(145deg, #f6cb9b, #db805e); }
+.collection.oceania-animals .tone-rose { background: linear-gradient(145deg, #ffd6bb, #e88a70); }
+
+@media (max-width: 760px) {
+  .page-hero.oceania-intro { min-height: 0; padding-bottom: 26px; }
+  .oceania-scene { position: relative; top: auto; right: auto; width: min(86vw, 430px); margin: 22px auto 0; transform: none; }
+}
+
+@media (max-width: 600px) {
+  .page-hero.oceania-intro:before { left: -42px; }
+  .page-hero.oceania-intro:after { right: -42px; }
+  .collection.oceania-animals:before,
+  .collection.oceania-animals:after { font-size: 145px; }
+}

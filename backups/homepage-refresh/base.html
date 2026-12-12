@@ -1,0 +1,26 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meet the animal residents of Liberty Bell Zoo and discover where they come from.">
+  <title>{% block title %}Liberty Bell Zoo — Meet our animal residents{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/site.css' %}">
+  <link rel="stylesheet" href="{% static 'css/zoo-friends.css' %}">
+  <link rel="stylesheet" href="{% static 'css/continent-picker.css' %}">
+  <link rel="stylesheet" href="{% static 'css/header-search.css' %}">
+  <link rel="stylesheet" href="{% static 'css/tropical-green.css' %}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{% url 'animals:home' %}"><img class="brand-mark" src="{% static 'images/bell-logo.svg' %}" alt=""><span>LIBERTY BELL <b>ZOO</b></span></a>
+    <nav aria-label="Main navigation"><form class="header-search" action="{% url 'animals:list' %}" method="get" role="search"><label class="visually-hidden" for="header-animal-query">Search animal names</label><input id="header-animal-query" type="search" name="q" placeholder="Search animal names…"><button type="submit" aria-label="Search animals">⌕</button></form><a class="nav-cta" href="{% url 'animals:continents' %}">Explore the zoo <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer class="site-footer"><a class="brand" href="{% url 'animals:home' %}"><img class="brand-mark" src="{% static 'images/bell-logo.svg' %}" alt=""><span>LIBERTY BELL <b>ZOO</b></span></a><p>Every animal has a story.</p><span>Liberty Bell Zoo · © {% now "Y" %}</span></footer>
+</body>
+</html>
