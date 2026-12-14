@@ -38,6 +38,30 @@ def home(request):
     return render(request, "animals/home.html", {"featured_animals": featured_animals})
 
 
+def zoo_map(request):
+    return render(request, "animals/map.html")
+
+
+def tickets(request):
+    return render(request, "animals/tickets.html")
+
+
+def support(request):
+    return render(request, "animals/support.html")
+
+
+def food_areas(request):
+    return render(request, "animals/food.html")
+
+
+def attractions(request):
+    return render(request, "animals/attractions.html")
+
+
+def kids_play(request):
+    return render(request, "animals/kids_play.html")
+
+
 def continent_select(request):
     continent_choices = []
     for slug, continent in CONTINENTS.items():

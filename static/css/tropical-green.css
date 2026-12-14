@@ -2,6 +2,7 @@
 .site-header{background:#16834e;color:#fff;border-bottom-color:#75c879}
 .site-header .brand{color:#fff}
 .site-header .brand b{color:#ffbd83}
+.animal-list-hero:before,.animal-list-hero:after{content:none}
 .header-search{background:#e5f5d9;border-color:#124d35;box-shadow:0 3px 0 #124d35}
 .header-search input{color:#153f30}
 .header-search input::placeholder{color:#587a5e}

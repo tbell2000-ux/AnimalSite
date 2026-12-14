@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Kids Adventure Play Area | Liberty Bell Zoo{% endblock %}
+{% block content %}
+<section class="kids-play-page section-wrap">
+  <a class="back-link" href="{% url 'animals:map' %}">← Back to the zoo map</a>
+  <header class="kids-play-heading">
+    <p class="eyebrow">CLIMB, SLIDE &amp; EXPLORE</p>
+    <h1>Kids Adventure <em>Play Area</em></h1>
+    <p>A place for little explorers to play, imagine, and take a break.</p>
+  </header>
+  <article class="kids-play-feature">
+    <img src="{% static 'images/kids-adventure-play-area.webp' %}" alt="Kids Adventure Play Area with climbing rocks, slides, a sandpit, shade, benches, and animal statues">
+    <div class="kids-play-copy">
+      <p class="attraction-number">A BIG ADVENTURE FOR LITTLE EXPLORERS</p>
+      <h2>Ready, set, play!</h2>
+      <p><strong>Ready, set, play!</strong> Climb the big rock wall, zoom down the twisty slide, and dig for treasure in the sandpit. Don't forget to say hi to our animal statues! Hop on the baby elephant, sit with the lion cub, or pose next to the giant turtle for a picture. There are shady spots and benches nearby, so grown-ups can rest while you explore!</p>
+    </div>
+  </article>
+</section>
+{% endblock %}

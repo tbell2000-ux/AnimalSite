@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Food Areas & Menus | Liberty Bell Zoo{% endblock %}
+{% block content %}
+<section class="food-page section-wrap">
+  <a class="back-link" href="{% url 'animals:map' %}">← Back to the zoo map</a>
+  <header class="food-page-heading">
+    <p class="eyebrow">ZOO DINING</p>
+    <h1>Food <em>areas</em></h1>
+    <p>Take a break and enjoy a bite at one of our zoo restaurants.</p>
+  </header>
+  <div class="restaurant-grid food-page-grid">
+    <section class="restaurant-card" aria-labelledby="rainforest-title">
+      <img class="restaurant-photo" src="{% static 'images/rainforest-grill.webp' %}" alt="Rainforest Grill restaurant, a rustic timber lodge surrounded by tropical greenery">
+      <div class="restaurant-content">
+        <p class="restaurant-kicker">TROPICAL FAVORITES</p><h2 id="rainforest-title">🌴 Rainforest Grill</h2><p class="restaurant-description">Tropical food and family favorites</p>
+        <table class="menu-table"><thead><tr><th scope="col">Item</th><th scope="col">Price</th></tr></thead><tbody>
+          <tr><td>Jungle Cheeseburger</td><td>$12.99</td></tr><tr><td>Grilled Chicken Sandwich</td><td>$11.99</td></tr><tr><td>Rainforest BBQ Ribs</td><td>$16.99</td></tr><tr><td>Tropical Chicken Wrap</td><td>$10.99</td></tr><tr><td>Chicken Tenders &amp; Fries</td><td>$9.99</td></tr><tr><td>Fresh Fruit Bowl</td><td>$5.99</td></tr><tr><td>Chocolate Brownie</td><td>$4.99</td></tr><tr><td>Fountain Drinks</td><td>$2.99</td></tr>
+        </tbody></table>
+        <p class="kids-meal-note"><strong>Kids Meals include:</strong> Choice of entrée, fries or fruit, and a drink.</p>
+      </div>
+    </section>
+    <section class="restaurant-card" aria-labelledby="savanna-title">
+      <img class="restaurant-photo" src="{% static 'images/savanna-cafe.webp' %}" alt="Savanna Café restaurant with outdoor seating beside the savanna habitat">
+      <div class="restaurant-content">
+        <p class="restaurant-kicker">QUICK BITES &amp; COOL TREATS</p><h2 id="savanna-title">🦒 Savanna Café</h2><p class="restaurant-description">Quick bites, snacks, and refreshing drinks</p>
+        <table class="menu-table"><thead><tr><th scope="col">Item</th><th scope="col">Price</th></tr></thead><tbody>
+          <tr><td>Savanna Chicken Wrap</td><td>$9.99</td></tr><tr><td>Giraffe Garden Salad</td><td>$8.99</td></tr><tr><td>Zebra Flatbread Pizza</td><td>$10.99</td></tr><tr><td>Safari Hot Dog</td><td>$6.99</td></tr><tr><td>Little Explorer's Kids Meal</td><td>$7.99</td></tr><tr><td>Fresh Fruit Cup</td><td>$3.99</td></tr><tr><td>Ice Cream</td><td>$3.99</td></tr><tr><td>Smoothies &amp; Lemonade</td><td>$4.99</td></tr>
+        </tbody></table>
+        <p class="kids-meal-note"><strong>Kids Meals include:</strong> Choice of entrée, fries or fruit, and a drink.</p>
+      </div>
+    </section>
+  </div>
+</section>
+{% endblock %}

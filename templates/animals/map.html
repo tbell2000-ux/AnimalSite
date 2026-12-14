@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Zoo Map & Things to Do | Liberty Bell Zoo{% endblock %}
+{% block content %}
+<section class="map-page section-wrap">
+  <header class="map-heading">
+    <p class="eyebrow">PLAN YOUR VISIT</p>
+    <h1>Liberty Bell Zoo <em>Map</em></h1>
+    <p>Find your way around the zoo, then pick an adventure below.</p>
+  </header>
+  <figure class="zoo-map-frame">
+    <img src="{% static 'images/liberty-bell-zoo-map.png' %}" alt="Illustrated Liberty Bell Zoo map showing animal habitats, the main entrance, train, restaurants, carousel, Ferris wheel, kids' playground, and map legend." fetchpriority="high">
+    <figcaption>Explore the zoo from the Main Entrance and follow the paths to your favorite stops.</figcaption>
+  </figure>
+  <section class="things-to-do" aria-labelledby="things-heading">
+    <div class="map-heading things-heading"><p class="eyebrow">MAKE A DAY OF IT</p><h2 id="things-heading">Things to <em>do</em></h2><p>Choose an activity to find your next stop.</p></div>
+    <nav class="activity-grid" aria-label="Things to do">
+      <a class="activity-button food-button" href="{% url 'animals:food' %}"><span class="activity-icon"><img src="{% static 'images/food-areas-icon.webp' %}" alt="Food areas"></span></a>
+      <a class="activity-button attractions-button" href="{% url 'animals:attractions' %}"><span class="activity-icon"><img src="{% static 'images/attractions-icon.webp' %}" alt="Attractions"></span></a>
+      <a class="activity-button play-button" href="{% url 'animals:kids_play' %}"><span class="activity-icon"><img src="{% static 'images/kids-play-area-icon.webp' %}" alt="Kids' play area"></span></a>
+    </nav>
+</section>
+</section>
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Zoo Attractions | Liberty Bell Zoo{% endblock %}
+{% block content %}
+<section class="attractions-page section-wrap">
+  <a class="back-link" href="{% url 'animals:map' %}">← Back to the zoo map</a>
+  <header class="attractions-page-heading">
+    <p class="eyebrow">MAKE A DAY OF IT</p>
+    <h1>Zoo <em>Attractions</em></h1>
+    <p>Hop aboard, take in the view, and pick your favorite ride.</p>
+  </header>
+  <div class="attraction-list">
+    <article class="attraction-feature">
+      <img src="{% static 'images/zoo-express-train.webp' %}" alt="The Zoo Express Train winding through the trees">
+      <div class="attraction-copy"><p class="attraction-number">01 · ALL ABOARD</p><h2>Zoo Express Train</h2><p><strong>All aboard!</strong> Hop on our little steam-style train and chug around the zoo. You'll zoom under bridges, past big rocks, and through the trees. Wave to your friends and listen for the whistle!</p></div>
+    </article>
+    <article class="attraction-feature">
+      <img src="{% static 'images/safari-ferris-wheel.webp' %}" alt="The Safari Ferris Wheel rising above the zoo grounds">
+      <div class="attraction-copy"><p class="attraction-number">02 · TAKE IN THE VIEW</p><h2>Safari Ferris Wheel</h2><p><strong>Up, up, and away!</strong> Climb into a colorful seat and float high above the zoo. From the top, you might even spot the giraffes! It's a slow, smooth ride, so you can look all around.</p></div>
+    </article>
+    <article class="attraction-feature">
+      <img src="{% static 'images/zoo-carousel.webp' %}" alt="The animal carousel with colorful horses and other zoo animals">
+      <div class="attraction-copy"><p class="attraction-number">03 · PICK A FAVORITE</p><h2>Carousel</h2><p><strong>Pick your favorite animal!</strong> Ride a tiger, a zebra, a giraffe, or even a panda as the carousel spins around and around. Hold on tight, smile big, and wave to your family!</p></div>
+    </article>
+  </div>
+</section>
+{% endblock %}

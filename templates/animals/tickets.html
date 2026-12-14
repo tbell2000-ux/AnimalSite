@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Buy Tickets | Liberty Bell Zoo{% endblock %}
+{% block content %}
+<section class="ticket-page">
+  <div class="zoo-hours-banner">The Zoo is open Thursday through Monday from 9:30 AM to 3 PM (last entry at 2 PM).</div>
+  <div class="ticket-inner">
+    <a class="ticket-back" href="{% url 'animals:map' %}">← Back to the zoo map</a>
+    <header class="ticket-heading">
+      <p class="ticket-eyebrow">PLAN YOUR VISIT</p>
+      <h1>Plan your zoo day</h1>
+      <p>Pick the pass that fits your family, then tell us who's coming. Adults buy tickets here for the whole group, and kids under 3 are always free.</p>
+    </header>
+    <form class="ticket-form" id="ticket-form">
+      <fieldset class="pass-options">
+        <legend class="visually-hidden">Choose your zoo pass</legend>
+        <label class="pass-card">
+          <input type="radio" name="pass" value="day" data-price="24" checked>
+          <span class="pass-card-content"><span class="pass-name">Day Pass</span><span class="pass-price">$24 <small>per adult</small></span><span class="pass-features"><span>All-day zoo entry</span><span>Kids' Adventure Play Area</span><span>Free stroller parking</span><span>Free map and animal-feeding times</span></span></span>
+        </label>
+        <label class="pass-card">
+          <input type="radio" name="pass" value="explorer" data-price="38">
+          <span class="pass-card-content"><span class="pass-badge">Most popular</span><span class="pass-name">Explorer Pass</span><span class="pass-price">$38 <small>per adult</small></span><span class="pass-includes">Everything in Day Pass, plus:</span><span class="pass-features"><span>Zoo Express Train ride</span><span>Carousel ride</span><span>Reusable souvenir water bottle</span></span></span>
+        </label>
+        <label class="pass-card pass-best-value">
+          <input type="radio" name="pass" value="vip" data-price="59">
+          <span class="pass-card-content"><span class="pass-badge">Best value</span><span class="pass-name">Safari VIP Pass</span><span class="pass-price">$59 <small>per adult</small></span><span class="pass-includes">Everything in Explorer Pass, plus:</span><span class="pass-features"><span>Safari Ferris Wheel ride</span><span>Skip-the-line entry and rides</span><span>$15 food voucher per adult</span><span>Reserved shaded seating</span><span>Free parking and a keepsake photo</span></span></span>
+        </label>
+      </fieldset>
+      <section class="ticket-quantities" aria-label="Ticket quantities">
+        <div class="quantity-row"><div><label for="adults-count">Adults</label><small>Ages 13 and up</small></div><div class="quantity-control"><button type="button" data-adjust="adults-count" data-change="-1" aria-label="Remove one adult">−</button><input id="adults-count" type="number" min="0" max="20" value="0" inputmode="numeric"><button type="button" data-adjust="adults-count" data-change="1" aria-label="Add one adult">+</button></div></div>
+        <div class="quantity-row"><div><label for="children-count">Children</label><small>Ages 3 to 12, half price</small></div><div class="quantity-control"><button type="button" data-adjust="children-count" data-change="-1" aria-label="Remove one child">−</button><input id="children-count" type="number" min="0" max="20" value="0" inputmode="numeric"><button type="button" data-adjust="children-count" data-change="1" aria-label="Add one child">+</button></div></div>
+        <div class="quantity-row"><div><label for="under3-count">Under 3</label><small>Always free</small></div><div class="quantity-control"><button type="button" data-adjust="under3-count" data-change="-1" aria-label="Remove one child under 3">−</button><input id="under3-count" type="number" min="0" max="20" value="0" inputmode="numeric"><button type="button" data-adjust="under3-count" data-change="1" aria-label="Add one child under 3">+</button></div></div>
+        <div class="ticket-total"><strong>Estimated total</strong><output id="ticket-total" aria-live="polite">$0.00</output></div>
+        <button class="ticket-submit" type="submit">Buy tickets</button>
+        <p class="ticket-notice" id="ticket-notice" role="status" hidden>Ticket checkout isn’t set up yet. This page shows an estimated total only.</p>
+      </section>
+    </form>
+    <section class="ticket-visit-info" aria-label="Zoo hours">
+      <article class="visit-info-card zoo-hours-card">
+        <h2>Zoo Hours</h2>
+        <h3>Regular Hours</h3>
+        <p class="visit-highlight">Open Thursday through Monday from 9:30 AM to 3 PM</p>
+        <p>Last entry at 2 PM. Advance online reservation required for general admission.</p>
+        <h3 class="holiday-heading">Holiday Hours</h3>
+        <h4>Winter Lights Nights</h4>
+        <p class="visit-meta">Nov. 19 – Jan. 9</p>
+        <p>Open select nights from 5–9 PM. Last entry at 8 PM. Closed December 24 and 25 and January 1.</p>
+        <h4 class="closed-heading">Christmas Eve and Christmas Day</h4>
+        <p class="visit-meta">December 24 and 25</p>
+        <p>Closed for the holiday.</p>
+      </article>
+    </section>
+    <p class="ticket-disclaimer">Prices are sample amounts. Tickets are valid for one day within 30 days of purchase. Rides depend on weather and height requirements. Group of 10 or more? Ask about group rates.</p>
+  </div>
+</section>
+<script>
+(() => {
+  const form = document.getElementById('ticket-form');
+  const total = document.getElementById('ticket-total');
+  const notice = document.getElementById('ticket-notice');
+  const quantities = ['adults-count', 'children-count', 'under3-count'];
+  const updateTotal = () => {
+    const pass = form.querySelector('input[name="pass"]:checked');
+    const adultPrice = Number(pass.dataset.price);
+    const adults = Number(document.getElementById('adults-count').value) || 0;
+    const children = Number(document.getElementById('children-count').value) || 0;
+    total.value = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(adultPrice * adults + adultPrice * 0.5 * children);
+  };
+  form.addEventListener('change', updateTotal);
+  form.querySelectorAll('[data-adjust]').forEach(button => button.addEventListener('click', () => {
+    const input = document.getElementById(button.dataset.adjust);
+    input.value = Math.max(Number(input.min), Math.min(Number(input.max), Number(input.value) + Number(button.dataset.change)));
+    updateTotal();
+  }));
+  quantities.forEach(id => document.getElementById(id).addEventListener('input', event => {
+    event.target.value = Math.max(0, Math.min(20, Number(event.target.value) || 0));
+    updateTotal();
+  }));
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    notice.hidden = false;
+  });
+  updateTotal();
+})();
+</script>
+{% endblock %}

@@ -10,11 +10,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{% static 'css/site.css' %}">
+  <link rel="stylesheet" href="{% static 'css/zoo-map.css' %}">
+  <link rel="stylesheet" href="{% static 'css/support.css' %}">
   <link rel="stylesheet" href="{% static 'css/zoo-friends.css' %}">
   <link rel="stylesheet" href="{% static 'css/continent-picker.css' %}?v=3">
   <link rel="stylesheet" href="{% static 'css/header-search.css' %}">
-  <link rel="stylesheet" href="{% static 'css/tropical-green.css' %}">
-  <link rel="stylesheet" href="{% static 'css/homepage-refresh.css' %}">
+  <link rel="stylesheet" href="{% static 'css/tropical-green.css' %}?v=2">
+  <link rel="stylesheet" href="{% static 'css/homepage-refresh.css' %}?v=15">
   <link rel="stylesheet" href="{% static 'css/animal-video.css' %}">
   <link rel="stylesheet" href="{% static 'css/asia-theme.css' %}?v=1">
   <link rel="stylesheet" href="{% static 'css/africa-theme.css' %}?v=2">
@@ -23,11 +25,12 @@
   <link rel="stylesheet" href="{% static 'css/oceania-theme.css' %}?v=1">
   <link rel="stylesheet" href="{% static 'css/south-america-theme.css' %}?v=1">
   <link rel="stylesheet" href="{% static 'css/north-america-theme.css' %}?v=3">
+  <link rel="stylesheet" href="{% static 'css/continent-scene.css' %}?v=1">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="{% url 'animals:home' %}"><img class="brand-mark" src="{% static 'images/bell-logo.svg' %}" alt=""><span>LIBERTY BELL <b>ZOO</b></span></a>
-    <nav aria-label="Main navigation"><form class="header-search" action="{% url 'animals:list' %}" method="get" role="search"><label class="visually-hidden" for="header-animal-query">Search animal names</label><input id="header-animal-query" type="search" name="q" placeholder="Search animal names…"><button type="submit" aria-label="Search animals">⌕</button></form><a class="nav-cta" href="{% url 'animals:continents' %}">Explore the zoo <span aria-hidden="true">↗</span></a></nav>
+    <nav aria-label="Main navigation"><a class="tickets-nav-link" href="{% url 'animals:tickets' %}"{% if request.resolver_match.url_name == 'tickets' %} aria-current="page"{% endif %}>Buy Tickets</a><a class="map-nav-link" href="{% url 'animals:map' %}"{% if request.resolver_match.url_name == 'map' %} aria-current="page"{% endif %}>Map</a><form class="header-search" action="{% url 'animals:list' %}" method="get" role="search"><label class="visually-hidden" for="header-animal-query">Search animal names</label><input id="header-animal-query" type="search" name="q" placeholder="Search animal names…"><button type="submit" aria-label="Search animals">⌕</button></form><a class="nav-cta" href="{% url 'animals:continents' %}">Explore the zoo <span aria-hidden="true">↗</span></a><a class="support-nav-link" href="{% url 'animals:support' %}"{% if request.resolver_match.url_name == 'support' %} aria-current="page"{% endif %}>Support</a></nav>
   </header>
   <main>{% block content %}{% endblock %}</main>
   <footer class="site-footer"><a class="brand" href="{% url 'animals:home' %}"><img class="brand-mark" src="{% static 'images/bell-logo.svg' %}" alt=""><span>LIBERTY BELL <b>ZOO</b></span></a><p>Every animal has a story.</p><span>Liberty Bell Zoo · © {% now "Y" %}</span></footer>

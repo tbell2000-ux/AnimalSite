@@ -1,0 +1,139 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Support Wildlife | Liberty Bell Zoo{% endblock %}
+{% block content %}
+<section class="support-page">
+  <nav class="support-subnav" aria-label="Support page sections">
+    <a href="#fundraiser">Fundraiser</a><a href="#animals">Animals</a><a href="#ways-to-help">Ways to help</a><a href="#contact">Contact</a>
+  </nav>
+  <header class="support-hero">
+    <h1>Wild hearts need<br>big-hearted friends</h1>
+    <p>Every ticket, donation and small choice you make helps protect animals that are running out of time. Join us and be part of their story.</p>
+  </header>
+  <div class="support-content">
+    <section id="fundraiser" class="fundraiser-card support-section">
+      <h2>Save Them Together fundraiser</h2>
+      <p class="support-intro">Our goal is $50,000 this season for habitat protection, rescue programs and better care for endangered animals.</p>
+      <div class="fundraiser-progress" id="fundraiser-progress" role="img" aria-label="31,250 dollars raised of a 50,000 dollar goal, 63 percent there"><span></span></div>
+      <div class="fundraiser-stats"><p><strong id="fundraiser-raised">$31,250</strong> raised of $50,000</p><p id="fundraiser-percent">63% there</p><p><span id="fundraiser-supporters">1,284</span> supporters</p></div>
+      <form class="donation-form" id="donation-form">
+        <fieldset><legend class="visually-hidden">Choose a donation amount</legend>
+          <label class="donation-option"><input type="radio" name="donation" value="10"><span>$10</span></label>
+          <label class="donation-option"><input type="radio" name="donation" value="25" checked><span>$25</span></label>
+          <label class="donation-option"><input type="radio" name="donation" value="50"><span>$50</span></label>
+          <label class="donation-option"><input type="radio" name="donation" value="100"><span>$100</span></label>
+          <label class="donation-custom"><span class="visually-hidden">Other donation amount</span><span aria-hidden="true">$</span><input type="number" name="custom_donation" min="1" placeholder="Other $" inputmode="decimal"></label>
+        </fieldset>
+        <button class="donate-button" type="submit">Donate now</button>
+        <p class="donation-note" id="donation-note" role="status">Sample goal and totals. Donations here are test money; no payment is taken.</p>
+      </form>
+    </section>
+
+    <section id="animals" class="support-section animal-support-section">
+      <h2>Animals who need us</h2><p class="support-intro">Meet some of the endangered animals your support helps protect.</p>
+      <div class="support-card-grid">
+        <article class="support-animal-card"><h3>Tiger</h3><p><em>Strong stripes, fragile future.</em><br>The largest wild cats on Earth have lost much of their forest home and still face poaching.</p><span class="conservation-tag">Endangered</span></article>
+        <article class="support-animal-card"><h3>African Elephant</h3><p><em>Gentle giants never forget, so let's never forget them.</em><br>Elephants shape forests and grasslands, but their homes keep shrinking.</p><span class="conservation-tag">Endangered</span></article>
+        <article class="support-animal-card"><h3>Axolotl</h3><p><em>Smiling face, shrinking home.</em><br>Wild axolotls live in only a few waterways in Mexico, where pollution and habitat loss put them at risk.</p><span class="conservation-tag">Critically Endangered</span></article>
+        <article class="support-animal-card"><h3>Chinese Giant Salamander</h3><p><em>Ancient and amazing, let's keep them around.</em><br>The biggest amphibian in the world needs clean, healthy streams and protection from overharvesting.</p><span class="conservation-tag">Critically Endangered</span></article>
+        <article class="support-animal-card"><h3>Komodo Dragon</h3><p><em>Mighty dragons of the islands.</em><br>The largest lizards on Earth live on just a few islands, and their habitat is shrinking.</p><span class="conservation-tag">Endangered</span></article>
+        <article class="support-animal-card"><h3>Tasmanian Devil</h3><p><em>Small but fierce, and worth fighting for.</em><br>A contagious disease has hit wild devils hard, and scientists are working to help them recover.</p><span class="conservation-tag">Endangered</span></article>
+      </div>
+      <p class="support-caption">Conservation status matches the zoo's animal list.</p>
+    </section>
+
+    <section id="ways-to-help" class="support-section ways-section">
+      <h2>Little things you can do every day</h2><p class="support-intro">You don't need to be an expert to make a difference. Start with one or two of these.</p>
+      <ol class="ways-grid">
+        <li><strong>Skip single-use plastic</strong><span>Bring a reusable bottle, bag and lunch container. Less plastic means less trash in wildlife habitats and oceans.</span></li>
+        <li><strong>Check your palm oil</strong><span>Look for RSPO-certified palm oil on labels to help protect rainforests where tigers and many other animals live.</span></li>
+        <li><strong>Recycle old electronics</strong><span>Phones and tablets contain minerals that are mined in sensitive habitats. Recycling helps reduce demand for new mining.</span></li>
+        <li><strong>Choose paper wisely</strong><span>Pick recycled paper or FSC-certified wood and paper products, which come from responsibly managed forests.</span></li>
+        <li><strong>Never buy wildlife products</strong><span>Avoid ivory, exotic pets and souvenirs made from animal parts, and report anything suspicious.</span></li>
+        <li><strong>Save energy and water</strong><span>Turn things off, walk or bike when you can, and take shorter showers. Climate change affects every animal's home.</span></li>
+        <li><strong>Make a wildlife-friendly yard</strong><span>Plant native flowers, skip pesticides and leave out clean water for birds, bees and butterflies.</span></li>
+        <li><strong>Pick up litter and tell friends</strong><span>A quick cleanup protects local wildlife, and sharing what you learn multiplies your impact.</span></li>
+      </ol>
+    </section>
+
+    <section id="contact" class="support-section contact-section">
+      <div><h2>Get in touch</h2><p>Have questions or want more information? Fill out the form and a member of our team will get back to you as soon as possible.</p></div>
+      <form class="contact-form" id="contact-form">
+        <label>Name <span>(Required)</span><input name="name" autocomplete="name" required></label>
+        <label>Email <span>(Required)</span><input type="email" name="email" autocomplete="email" required></label>
+        <label>Phone<input type="tel" name="phone" autocomplete="tel" placeholder="(999) 999-9999"></label>
+        <label>Message <span>(Required)</span><textarea name="message" rows="4" required></textarea></label>
+        <button class="contact-submit" type="submit">Submit</button>
+      </form>
+    </section>
+  </div>
+  <div class="thanks-modal" id="thanks-modal" hidden>
+    <button class="thanks-backdrop" type="button" data-close-thanks aria-label="Close thank you message"></button>
+    <section class="thanks-dialog" role="dialog" aria-modal="true" aria-labelledby="thanks-title" aria-describedby="thanks-message" tabindex="-1">
+      <button class="thanks-x" type="button" data-close-thanks aria-label="Close">×</button>
+      <p class="thanks-spark" aria-hidden="true">♥</p>
+      <h2 id="thanks-title">Thanks!</h2>
+      <p id="thanks-message">Thanks for getting in touch. This demo form doesn't send messages yet.</p>
+      <button class="contact-submit" type="button" data-close-thanks>Close</button>
+    </section>
+  </div>
+  <footer class="support-demo-note">Sample content for a school or demo project. Replace the numbers, names and contact details with your zoo's own.</footer>
+</section>
+<script>
+(() => {
+  const donationForm = document.getElementById('donation-form');
+  const donationNote = document.getElementById('donation-note');
+  const raisedDisplay = document.getElementById('fundraiser-raised');
+  const progressBar = document.getElementById('fundraiser-progress');
+  const percentDisplay = document.getElementById('fundraiser-percent');
+  const supporterDisplay = document.getElementById('fundraiser-supporters');
+  const goal = 50000;
+  let raised = 31250;
+  let supporters = 1284;
+  const formatDollars = amount => '$' + amount.toLocaleString('en-US', { maximumFractionDigits: 2 });
+  const updateFundraiser = () => {
+    const percent = Math.round((raised / goal) * 100);
+    raisedDisplay.textContent = formatDollars(raised);
+    percentDisplay.textContent = `${percent}% there`;
+    supporterDisplay.textContent = supporters.toLocaleString('en-US');
+    progressBar.querySelector('span').style.width = `${Math.min(percent, 100)}%`;
+    progressBar.setAttribute('aria-label', `${formatDollars(raised)} raised of $50,000, ${percent} percent there`);
+  };
+  const customAmount = donationForm.elements.custom_donation;
+  donationForm.querySelectorAll('input[name="donation"]').forEach(input => input.addEventListener('change', () => { customAmount.value = ''; }));
+  customAmount.addEventListener('input', () => {
+    if (customAmount.value) donationForm.querySelectorAll('input[name="donation"]').forEach(input => { input.checked = false; });
+  });
+  donationForm.addEventListener('submit', event => {
+    event.preventDefault();
+    const custom = Number(customAmount.value);
+    const selected = donationForm.querySelector('input[name="donation"]:checked');
+    const amount = custom > 0 ? custom : Number(selected?.value || 0);
+    if (amount <= 0) {
+      donationNote.textContent = 'Choose or enter a test donation amount. No payment is taken.';
+      return;
+    }
+    raised += amount;
+    supporters += 1;
+    updateFundraiser();
+    donationNote.textContent = `Thanks for adding ${formatDollars(amount)} in test money to the fundraiser. No payment is taken.`;
+  });
+  const contactForm = document.getElementById('contact-form');
+  const thanksModal = document.getElementById('thanks-modal');
+  const thanksDialog = thanksModal.querySelector('.thanks-dialog');
+  let previousFocus = null;
+  const closeThanks = () => {
+    thanksModal.hidden = true;
+    previousFocus?.focus();
+  };
+  contactForm.addEventListener('submit', event => {
+    event.preventDefault();
+    previousFocus = document.activeElement;
+    thanksModal.hidden = false;
+    thanksDialog.focus();
+  });
+  thanksModal.querySelectorAll('[data-close-thanks]').forEach(button => button.addEventListener('click', closeThanks));
+  document.addEventListener('keydown', event => { if (event.key === 'Escape' && !thanksModal.hidden) closeThanks(); });
+})();
+</script>
+{% endblock %}

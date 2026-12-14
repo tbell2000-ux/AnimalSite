@@ -4,7 +4,7 @@
   position: relative;
   isolation: isolate;
   padding: 12px 4% 40px;
-  background: #b8e0a2 url('../images/continent-background.svg') center 55% / cover no-repeat;
+  background: #b8e0a2;
   color: #143d35;
   min-height: 680px;
   overflow: hidden;
@@ -294,5 +294,26 @@
     margin-top: 16px;
     font-size: 13px;
     text-align: center;
+  }
+}
+
+/* Use the zoo landscape as the continent picker stage and clear the side flourishes. */
+.continent-intro:before,
+.continent-intro:after {
+  display: none;
+}
+
+.continent-world {
+  background: #83d3eb url('../images/continent-scene-background.png') center 55% / cover no-repeat;
+}
+
+.continent-world:before {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .continent-world {
+    background-position: center center;
+    background-size: auto 100%;
   }
 }
